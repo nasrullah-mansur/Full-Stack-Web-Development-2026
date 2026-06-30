@@ -4,56 +4,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="We are very happy to learn html">
-
-    <meta name="robots" content="index, follow">
-
-    <link rel="shortcut icon" href="images/favicon.png" type="image/png">
-
-
-    <title>Document</title>
+    <title>Class - 05</title>
 </head>
 
 <body>
 
-    <!-- <video autoplay muted>
-        <source src="videos/video.mp4" type="video/mp4">
-        <source src="videos/video.mp4" type="video/mp4">
-        <source src="videos/video.mp4" type="video/mp4">
-        <source src="videos/video.mp4" type="video/mp4">
-        <source src="videos/video.mp4" type="video/mp4">
 
-        Sorry tomar net nai
-    </video> -->
+    <form action="index.html" method="get">
 
+        <!-- <input type="hidden" value="this is default" name="hidden_vai"> -->
 
-    <!-- <video>
-        <source src="https://youtu.be/8G2icQL-b4k?si=PYskcXHekDsFaE2J">
-    </video> -->
+        <label for="first_name">First name</label>
+        <input value="nasrullah" readonly id="first_name" type="text" placeholder="First name" name="first_name">
 
+        <br>
+        <br>
 
-    <h1>this is test</h1>
+        <label for="last_name">Last name</label>
+        <input value="mansur" disabled id="last_name" type="text" placeholder="Last name" name="last_name">
 
-    <p> hello © ❤️😊🤣 </p>
+        <br>
+        <br>
 
-
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/Qw4bsEELzGI?si=G7yABZXb0VNeyZW_"
-        title="YouTube video player" frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-    <br>
-    <br>
-
-    <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1826.543626259466!2d90.47399188822011!3d23.708578000514542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b70054decb79%3A0x5cd9f2b094411fd2!2sAhmad&#39;s%20Education!5e0!3m2!1sen!2sbd!4v1782744221468!5m2!1sen!2sbd"
-        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <label for="email">Your Email</label>
+        <input id="email" type="email" placeholder="Your Email" name="email">
 
 
+        <br>
+        <br>
+
+        <label for="image">select your profile picture</label>
+        <input id="image" type="file" name="image">
 
 
+        <br>
+        <br>
+
+        <label for="phone_number">Phone Number</label>
+        <input id="phone_number" type="number" placeholder="Phone Number" name="phone_number">
+
+        <br>
+        <br>
+
+        <input checked id="html" type="checkbox" name="skills">
+        <label for="html">HTML</label>
+
+        <input id="css" type="checkbox" name="skills">
+        <label for="css">CSS</label>
+
+
+        <h4>Your Gender</h4>
+
+        <input checked id="male" type="radio" name="gender">
+        <label for="male">Male</label>
+
+        <input id="female" type="radio" name="gender">
+        <label for="female">Female</label>
+
+
+
+
+
+
+        <!--         
+        <input type="checkbox">
+        <input type="email">
+        <input type="file">
+        <input type="hidden">
+        <input type="number">
+        <input type="password">
+        <input type="radio">
+        <input type="search">
+        <input type="text">
+         -->
+
+        <br>
+        <br>
+
+        <label for="month">Select month</label>
+        <select name="" id="month">
+            <option value="Jan">Jan</option>
+            <option value="Feb">Feb</option>
+            <option value="Mar">Mar</option>
+            <option value="Apr">Apr</option>
+        </select>
+
+        <textarea placeholder="your store here ..." name="" id=""></textarea>
+
+
+
+        <br>
+        <br>
+
+        <button type="button">Simple Button</button>
+        <button type="submit">Submit Button</button>
+        <button type="reset">Reset Form</button>
+
+
+        <!-- 
+        1. form
+        2. label
+        3. input
+        4. textarea
+        5. button
+        6. select
+        7. option
+        -->
+
+
+    </form>
 
 
 </body>
