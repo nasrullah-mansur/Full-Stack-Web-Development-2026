@@ -22,108 +22,188 @@ h4 {
     font-weight: 600
 }
 
+/* 
+    CSS div based layout
+    1. flot
+    2. flex
+    3. grid
+*/
 
-/* .box {
-    width: 400px;
-    height: 400px;
-    border: 2px solid red;
-    margin: 50px auto;
+
+.main .item:nth-child(2n - 1) {
+    background-color: #1abc9c;
+}
+
+.main .item:nth-child(2n) {
+    background-color: #9b59b6;
 }
 
 
-.box img {
+/* 
+*************** Header section
+*/
+
+.header {
+    padding: 15px 0;
+    background-color: #ecf0f1;
+    border-bottom: 1px solid #ddd;
+}
+
+.header .container {
+    width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.header .container .logo img {
+    width: 200px;
+}
+
+.header .container .list {
+    margin-left: auto;
+}
+
+.header .container .list ul {
+    display: flex;
+    list-style: none;
+}
+
+.header .container .list ul li a {
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    color: #000;
+    transition: all ease .2s;
+}
+
+.header .container .list ul li a:hover {
+    color: #00DF98;
+}
+
+.header .container .account {
+    display: flex;
+}
+
+.header .container .account a {
+    font-size: 18px;
+    color: #06835B;
+    border: 1px solid #06835B;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all ease .2s;
+}
+
+.header .container .account a:last-child {
+    margin-left: 5px;
+}
+
+.header .container .account a:hover {
+    background-color: #06835B;
+    color: #fff;
+}
+
+
+/* 
+************************ Banner are
+*/
+
+.banner {
+    background-image: url(../images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* .banner .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: -1;
 } */
 
 
-
-.main {
-    width: 600px;
-    height: 500px;
-    border: 2px solid red;
-    margin: 100px auto;
-    position: relative;
-}
-
-.main .box {
-    width: 200px;
-    height: 200px;
-    background-color: green;
-    background-color: blue;
+.banner .overlay {
     position: absolute;
-    /* margin-top: 150px;
-    margin-left: 150px; */
-
-    left: 50%;
-    top: 50%;
-
-    /* transform: translateX(-50%) translateY(-50%); */
-    transform: translate(-50%, -50%);
-
-
-
-
-
-    /* right: ; */
-    /* bottom: ; */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to top, #06835B, #00DF98);
+    z-index: -1;
+    opacity: 0.7;
 }
 
-/* .main .one {
-    z-index: 5;
+.banner .container {
+    width: 960px;
+    margin: 0 auto;
+    padding: 100px 0;
 }
 
-.main .two {
-    background-color: yellow;
-    left: 30%;
-    top: 30%;
-    z-index: 2;
-} */
-
-
-.bg-box {
-    width: 500px;
-    height: 500px;
-    border: 2px solid red;
-    background-color: rgba(255, 0, 0, 0.2);
-    margin: 50px auto;
-
-    /* background-image: url(../images/favicon.png); */
-    /* background-image: url(../images/bg.png); */
-
-    background-repeat: no-repeat;
-
-    /* background-position: 50% 50%; */
-    /* background-position: center center; */
-    /* background-position: center;
-
-    background-size: cover; */
-
-
-    /* background-image: linear-gradient(to left bottom, red, green); */
-    /* background-image: linear-gradient(10deg, red, green); */
-
-
+.banner .container h1 {
+    font-size: 46px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
 }
 
-/* body {
-    background-image: url(../images/bg.png);
-    background-repeat: no-repeat;
-} */
-
-.shadow-box {
-    width: 200px;
-    height: 200px;
-    /* background-color: green; */
-    margin: 100px auto;
-
-    /* box-shadow: -10px 20px 10px red; */
-    /* box-shadow: 0 0 10px red; */
-    /* box-shadow: 0 0 0 10px red; */
+.banner .container p {
+    font-size: 18px;
+    line-height: 28px;
+    max-width: 620px;
+    color: #fff;
 }
 
-.shadow-box h1 {
-    font-size: 30px;
-    text-shadow: 3px 3px 0 red;
+/* 
+****************** Our Services
+*/
+
+.services {
+    padding: 100px 0;
+}
+
+.services h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #06835B;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services .container {
+    width: 960px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+.services .container .service-item {
+    width: calc(100% / 3);
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    text-align: center;
+    transition: all ease .3s;
+}
+
+.services .container .service-item:hover {
+    box-shadow: 0 5px 10px rgba(0, 223, 152, 0.6);
+}
+
+.services .container .service-item h4 {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.services .container .service-item p {
+    font-size: 16px;
+    font-weight: 300;
 }
