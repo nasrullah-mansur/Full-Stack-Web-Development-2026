@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.box {
+    width: 960px;
+    border: 2px solid red;
+    margin: 100px auto;
+
+    display: grid;
+    /* grid-template-columns: 100px 200px 300px; */
+    /* grid-template-columns: auto auto auto; */
+    /* grid-template-columns: 1fr 1fr 1fr; */
+    /* grid-template-columns: 50% 25% 25%; */
+    /* grid-template-columns: 6fr 3fr 3fr; */
+    grid-template-columns: repeat(3, 1fr);
+
+    grid-template-rows: repeat(2, 100px);
+
+    gap: 20px;
+}
+
+.box .item {
+    border: 1px solid black;
+    box-sizing: border-box;
+}

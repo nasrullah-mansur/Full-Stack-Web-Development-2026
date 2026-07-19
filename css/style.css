@@ -51,6 +51,17 @@ h4 {
     flex: 1;
 }
 
+.section-heading {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
 /* 
 ================ Header section
 */
@@ -172,6 +183,16 @@ h4 {
 .banner {
     padding: 100px 0;
     background-color: rgba(139, 195, 74, 0.1);
+    position: relative;
+}
+
+.banner>img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 340px;
+    z-index: -1;
+    opacity: 0.4;
 }
 
 .banner .container {
@@ -228,4 +249,195 @@ h4 {
 
 .banner .container .content-area .btn-area a span {
     font-weight: 600;
+}
+
+
+/* 
+============== Services
+*/
+
+.service {
+    background-color: #111111;
+    padding: 35px 0;
+}
+
+.service .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service .container .service-item {
+    width: calc(25% - (60px / 4));
+    background-color: #303030;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.service .container .service-item i {
+    font-size: 26px;
+    color: var(--primary-hover-color);
+}
+
+.service .container .service-item>div {
+    padding-left: 15px;
+}
+
+.service .container .service-item>div a {
+    display: block;
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: var(--heading-font);
+}
+
+.service .container .service-item>div span {
+    display: block;
+    color: white;
+    font-weight: 500;
+}
+
+/* 
+============== Product
+*/
+
+.product {
+    padding: 150px 0;
+}
+
+.product .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product .product-item {
+    width: calc(25% - (60px / 4));
+}
+
+.product .product-item img {
+    width: 100%;
+}
+
+.product .product-item .category {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: rgba(17, 17, 17, 0.5);
+}
+
+.product .product-item .title {
+    display: block;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111111;
+    transition: all ease .3s;
+}
+
+.product .product-item .title:hover {
+    color: var(--primary-color);
+}
+
+.product .product-item .price {
+    display: block;
+    text-align: center;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* 
+============== Review
+*/
+.review {
+    padding: 100px 0;
+    background-color: #F9F8F5;
+}
+
+.review .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.review .review-item {
+    width: calc((100% / 3) - (40px / 3));
+    background-color: #fff;
+    padding: 50px;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.review .review-item .stars {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.review .review-item .stars i {
+    color: #FFBB1E;
+}
+
+.review .review-item p {
+    text-align: center;
+    color: rgba(17, 17, 17, 0.8);
+    line-height: 26px;
+}
+
+.review .review-item .author {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    gap: 10px;
+}
+
+.review .center-review {
+    background-image: url(../images/review-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 1;
+}
+
+.review .center-review::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #111111;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+.review .center-review h4 {
+    font-size: 34px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+}
+
+.review .center-review p {
+    color: white;
+    margin: 20px 0 50px;
+}
+
+.review .center-review .btn {
+    text-align: center;
+}
+
+.review .center-review .btn a {
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 5px;
+    color: #fff;
+    background-color: var(--primary-hover-color);
 }
