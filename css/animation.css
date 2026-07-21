@@ -59,6 +59,7 @@ h4 {
     height: 400px;
     border: 2px solid black;
     margin: 50px auto;
+    position: relative;
 }
 
 .parent .child {
@@ -71,6 +72,10 @@ h4 {
     animation-timing-function: linear;
     /* animation-direction: alternate; */
     clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+
+    position: absolute;
+    top: 0;
+    left: 0;
 }
 
 .parent .child:hover {
@@ -82,9 +87,28 @@ h4 {
 @keyframes rotateBox {
     0% {
         transform: rotate(0);
+        left: 0;
+        top: 0;
+    }
+
+    25% {
+        left: 500px;
+        top: 0;
+    }
+
+    50% {
+        top: 300px;
+        left: 500px;
+    }
+
+    75% {
+        left: 0;
+        top: 300px;
     }
 
     100% {
         transform: rotate(360deg);
+        left: 0;
+        top: 0;
     }
 }
