@@ -1,6 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
     --cusrom-nato-sans: "Noto Sans", sans-serif;
     --animate-float-rotate: float-rotate 6s ease-in-out infinite;
