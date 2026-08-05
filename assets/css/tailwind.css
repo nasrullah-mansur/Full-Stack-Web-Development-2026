@@ -1,74 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 @theme {
-    --cusrom-nato-sans: "Noto Sans", sans-serif;
-    --animate-float-rotate: float-rotate 6s ease-in-out infinite;
-
-    --color-theme: blue;
-
-    --default-transition: all ease .3s;
-
-    @keyframes float-rotate {
-
-        0%,
-        100% {
-            transform: translateY(0) rotate(0deg);
-        }
-
-        25% {
-            transform: translateY(-8px) rotate(2deg);
-        }
-
-        50% {
-            transform: translateY(-15px) rotate(0deg);
-        }
-
-        75% {
-            transform: translateY(-8px) rotate(-2deg);
-        }
-    }
+    --color-primary: #1A2C79;
+    --color-secondary: #E80566;
+    --font-archivo: "Archivo", sans-serif;
 }
 
-@layer base {
-    h1 {
-        font-size: 56px;
-    }
-}
-
-
-@layer components {
-    .custom-heading {
-        @apply text-white bg-red-500 text-[26px] font-bold;
-        text-decoration: underline;
-    }
-}
-
-@utility container {
-    width: 100%;
-    margin-inline: auto;
-    padding-inline: 1rem;
-
-    @media (min-width: 640px) {
-        padding-inline: 1.25rem;
-    }
-
-    @media (min-width: 768px) {
-        padding-inline: 1.5rem;
-    }
-
-    @media (min-width: 1024px) {
-        max-width: 1200px;
-        padding-inline: 2rem;
-    }
-
-    @media (min-width: 1280px) {
-        max-width: 1200px;
-    }
-
-    @media (min-width: 1536px) {
-        max-width: 1200px;
+@layer {
+    .container {
+        @apply max-w-[1100px] mx-auto px-3 lg:px-5;
     }
 }

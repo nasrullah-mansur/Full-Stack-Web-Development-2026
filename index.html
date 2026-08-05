@@ -1,315 +1,229 @@
-<!DOCTYPE html>
-<html lang="en" class="dark">
+<!doctype html>
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tailwind CSS</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corpor X</title>
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Icon -->
+    <link rel="stylesheet" href="assets/css/all.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/png" />
 </head>
 
 <body class="min-h-screen flex flex-col">
-
-    <header class="sticky top-0 z-50 border-b border-orange-100/50 bg-white/80 backdrop-blur-xl">
-        <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
-
-            <!-- Logo -->
-            <a href="#" class="flex items-center gap-3">
-                <div
-                    class="flex h-12 w-12 items-center justify-center rounded-full bg-orange-500 text-xl font-bold text-white shadow-lg">
-                    🍽️
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold text-gray-900">
-                        Foodie
-                    </h2>
-                    <p class="-mt-1 text-xs text-gray-500">
-                        Delicious Restaurant
-                    </p>
-                </div>
+    <!-- Header start -->
+    <header class="absolute top-0 left-0 bg-primary w-screen py-2">
+        <div class="container flex justify-between items-center">
+            <a href="#">
+                <img src="assets/images/logo-header.png" alt="brand logo" />
             </a>
 
-            <!-- Navigation -->
-            <nav class="hidden items-center gap-8 lg:flex">
-
-                <ul class="flex gap-x-4">
-                    <li class="py-[10px]"><a href="#">Home</a></li>
-
-                    <li class="py-[10px]"><a href="#">Menu</a></li>
-
-                    <li class="group relative py-[10px]">
-                        <a href="#">Categories <span class="group-hover:rotate-[180deg] inline-block">&darr;</span></a>
-
+            <nav class="hidden lg:block">
+                <ul class="flex gap-x-5">
+                    <li class="group relative py-4">
+                        <a class="px-5 flex items-center gap-x-2 text-white/90 hover:text-white duration-300" href="#">
+                            <span>Home</span>
+                            <i class="fa-solid group-hover:rotate-180 duration-300 text-[12px] fa-chevron-down"></i>
+                        </a>
                         <ul
-                            class="absolute left-0 top-full transition-all invisible duration-900 opacity-0 group-hover:visible group-hover:opacity-100 min-w-[180px] rounded-lg bg-white p-3 shadow-xl border border-gray-100">
-
-                            <li><a class="block rounded px-3 py-2 hover:bg-orange-50" href="#">Category One</a></li>
-                            <li><a class="block rounded px-3 py-2 hover:bg-orange-50" href="#">Category Two</a></li>
-                            <li><a class="block rounded px-3 py-2 hover:bg-orange-50" href="#">Category Three</a></li>
-                            <li><a class="block rounded px-3 py-2 hover:bg-orange-50" href="#">Category Four</a></li>
-                            <li><a class="block rounded px-3 py-2 hover:bg-orange-50" href="#">Category Five</a></li>
-
+                            class="absolute group-hover:visible group-hover:opacity-100 invisible opacity-0 duration-300 top-full left-0 min-w-[180px] bg-white shadow-2xl rounded-[5px]">
+                            <li>
+                                <a class="block px-5 py-2 duration-300 hover:bg-primary/10 text-black/60 hover:text-black/70"
+                                    href="#">Home Page 01</a>
+                            </li>
+                            <li>
+                                <a class="block px-5 py-2 duration-300 hover:bg-primary/10 text-black/60 hover:text-black/70"
+                                    href="#">Home Page 02</a>
+                            </li>
+                            <li>
+                                <a class="block px-5 py-2 duration-300 hover:bg-primary/10 text-black/60 hover:text-black/70"
+                                    href="#">Home Page 03</a>
+                            </li>
+                            <li>
+                                <a class="block px-5 py-2 duration-300 hover:bg-primary/10 text-black/60 hover:text-black/70"
+                                    href="#">Home Page 04</a>
+                            </li>
+                            <li>
+                                <a class="block px-5 py-2 duration-300 hover:bg-primary/10 text-black/60 hover:text-black/70"
+                                    href="#">Home Page 05</a>
+                            </li>
+                            <li>
+                                <a class="block px-5 py-2 duration-300 hover:bg-primary/10 text-black/60 hover:text-black/70"
+                                    href="#">Home Page 06</a>
+                            </li>
                         </ul>
                     </li>
-
-                    <li class="py-[10px]"><a href="#">Offers</a></li>
-                    <li class="py-[10px]"><a href="#">About</a></li>
-                    <li class="py-[10px]"><a href="#">Contact</a></li>
+                    <li class="py-4">
+                        <a class="px-5 text-white/90 hover:text-white duration-300" href="#">About</a>
+                    </li>
+                    <li class="py-4">
+                        <a class="px-5 text-white/90 hover:text-white duration-300" href="#">Pages</a>
+                    </li>
+                    <li class="py-4">
+                        <a class="px-5 text-white/90 hover:text-white duration-300" href="#">Services</a>
+                    </li>
+                    <li class="py-4">
+                        <a class="px-5 text-white/90 hover:text-white duration-300" href="#">Project</a>
+                    </li>
+                    <li class="py-4">
+                        <a class="px-5 text-white/90 hover:text-white duration-300" href="#">Blog</a>
+                    </li>
+                    <li class="py-4">
+                        <a class="px-5 text-white/90 hover:text-white duration-300" href="#">Contact</a>
+                    </li>
                 </ul>
-
-
             </nav>
 
-            <!-- Right Side -->
-            <div class="hidden items-center gap-4 lg:flex">
-
-                <!-- Search -->
+            <!-- Mobile menu icon -->
+            <div class="lg:hidden">
                 <button
-                    class="rounded-full border border-gray-200 p-3 transition hover:border-orange-500 hover:bg-orange-50">
-                    🔍
+                    class="w-[36px] h-[36px] text-white cursor-pointer rounded-sm border border-white flex justify-center items-center">
+                    <i class="fa-solid fa-bars"></i>
                 </button>
-
-                <!-- Cart -->
-                <button
-                    class="relative rounded-full border border-gray-200 p-3 transition hover:border-orange-500 hover:bg-orange-50">
-                    🛒
-
-                    <span
-                        class="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-[10px] font-bold text-white">
-                        3
-                    </span>
-
-                </button>
-
-                <a href="#" class="font-medium text-gray-700 hover:text-orange-500">
-                    Login
-                </a>
-
-                <a href="#"
-                    class="rounded-full bg-orange-500 px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-1 hover:bg-orange-600">
-                    Order Now
-                </a>
-
             </div>
-
-            <!-- Mobile -->
-            <div class="flex items-center gap-3 lg:hidden">
-
-                <button class="relative rounded-full border p-3">
-                    🛒
-
-                    <span
-                        class="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-orange-500 text-[10px] text-white">
-                        3
-                    </span>
-
-                </button>
-
-                <button class="rounded-lg border p-3">
-                    ☰
-                </button>
-
-            </div>
-
         </div>
     </header>
+    <!-- Header end -->
 
+    <main class="flex-1"></main>
 
-    <main class="flex-1 min-h-[200px]"></main>
-
-
-    <footer class="bg-gray-950 text-white">
-
-        <div class="mx-auto max-w-7xl px-6 py-20">
-
-            <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
-
-                <!-- About -->
-                <div>
-
-                    <div class="mb-6 flex items-center gap-3">
-
-                        <div class="flex h-12 w-12 items-center justify-center rounded-full bg-orange-500 text-xl">
-                            🍽️
-                        </div>
-
-                        <div>
-
-                            <h3 class="text-2xl font-bold">
-                                Foodie
-                            </h3>
-
-                            <p class="text-sm text-gray-400">
-                                Restaurant
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <p class="leading-7 text-gray-400">
-                        We serve delicious meals made with fresh ingredients and
-                        deliver happiness right to your doorstep.
+    <!-- Footer start -->
+    <footer class="bg-primary text-white">
+        <div class="container py-[100px]">
+            <div class="flex gap-y-[30px] flex-wrap lg:flex-nowrap justify-between">
+                <div class="w-full md:w-1/2 lg:w-[380px] pr-[40px] lg:pr-0">
+                    <a href="#">
+                        <img src="assets/images/logo-header.png" alt="footer logo" />
+                    </a>
+                    <p class="mt-[30px] text-white/70">
+                        Interactively unleash interactive best practices before technically sound portals.
                     </p>
 
-                    <div class="mt-8 flex gap-3">
+                    <ul class="flex gap-2 mt-[30px]">
+                        <li class="relative group">
+                            <a class="inline-flex justify-center items-center bg-[#1C9EED] rounded-full py-1 w-[40px] h-[40px]"
+                                href="#">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
 
-                        <a href="#"
-                            class="flex h-11 w-11 items-center justify-center rounded-full bg-gray-800 transition hover:bg-orange-500">
-                            📘
-                        </a>
-
-                        <a href="#"
-                            class="flex h-11 w-11 items-center justify-center rounded-full bg-gray-800 transition hover:bg-orange-500">
-                            📷
-                        </a>
-
-                        <a href="#"
-                            class="flex h-11 w-11 items-center justify-center rounded-full bg-gray-800 transition hover:bg-orange-500">
-                            🐦
-                        </a>
-
-                        <a href="#"
-                            class="flex h-11 w-11 items-center justify-center rounded-full bg-gray-800 transition hover:bg-orange-500">
-                            ▶️
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <!-- Quick Links -->
-                <div>
-
-                    <h4 class="mb-6 text-xl font-semibold">
-                        Quick Links
-                    </h4>
-
-                    <ul class="space-y-4 text-gray-400">
-
-                        <li><a href="#" class="transition hover:text-orange-400">Home</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Menu</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">About</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Offers</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Contact</a></li>
-
+                            <div
+                                class="absolute invisible opacity-0 group-hover:visible group-hover:opacity-100 duration-300 bottom-[calc(100%+10px)] -translate-x-1/2 left-1/2 bg-white px-2 py-0.5 rounded-xs text-black">
+                                <span class="text-nowrap">40K Flowers</span>
+                                <span
+                                    class="absolute left-1/2 -bottom-[5px] bg-white w-[10px] h-[10px] -translate-x-1/2 rotate-45"></span>
+                            </div>
+                        </li>
+                        <li class="relative group">
+                            <a class="inline-flex justify-center items-center bg-[#3b5999] rounded-full py-1 w-[40px] h-[40px]"
+                                href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <div
+                                class="absolute invisible opacity-0 group-hover:visible group-hover:opacity-100 duration-300 bottom-[calc(100%+10px)] -translate-x-1/2 left-1/2 bg-white px-2 py-0.5 rounded-xs text-black">
+                                <span class="text-nowrap">40K Flowers</span>
+                                <span
+                                    class="absolute left-1/2 -bottom-[5px] bg-white w-[10px] h-[10px] -translate-x-1/2 rotate-45"></span>
+                            </div>
+                        </li>
+                        <li class="relative group">
+                            <a class="inline-flex justify-center items-center bg-[#cd201f] rounded-full py-1 w-[40px] h-[40px]"
+                                href="#"><i class="fa-brands fa-youtube"></i></a>
+                            <div
+                                class="absolute invisible opacity-0 group-hover:visible group-hover:opacity-100 duration-300 bottom-[calc(100%+10px)] -translate-x-1/2 left-1/2 bg-white px-2 py-0.5 rounded-xs text-black">
+                                <span class="text-nowrap">40K Flowers</span>
+                                <span
+                                    class="absolute left-1/2 -bottom-[5px] bg-white w-[10px] h-[10px] -translate-x-1/2 rotate-45"></span>
+                            </div>
+                        </li>
+                        <li class="relative group">
+                            <a class="inline-flex justify-center items-center bg-[#ea4c89] rounded-full py-1 w-[40px] h-[40px]"
+                                href="#"><i class="fa-brands fa-dribbble"></i></a>
+                            <div
+                                class="absolute invisible opacity-0 group-hover:visible group-hover:opacity-100 duration-300 bottom-[calc(100%+10px)] -translate-x-1/2 left-1/2 bg-white px-2 py-0.5 rounded-xs text-black">
+                                <span class="text-nowrap">40K Flowers</span>
+                                <span
+                                    class="absolute left-1/2 -bottom-[5px] bg-white w-[10px] h-[10px] -translate-x-1/2 rotate-45"></span>
+                            </div>
+                        </li>
                     </ul>
-
                 </div>
+                <div class="w-full md:w-1/2 lg:w-[280px]">
+                    <h4 class="text-[22px] font-bold mb-[30px]">Company</h4>
 
-                <!-- Categories -->
-                <div>
-
-                    <h4 class="mb-6 text-xl font-semibold">
-                        Categories
-                    </h4>
-
-                    <ul class="space-y-4 text-gray-400">
-
-                        <li><a href="#" class="transition hover:text-orange-400">Pizza</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Burger</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Chicken</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Desserts</a></li>
-
-                        <li><a href="#" class="transition hover:text-orange-400">Drinks</a></li>
-
+                    <ul>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300" href="#">About
+                                Us</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Careers</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Customers</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Community</a>
+                        </li>
                     </ul>
-
                 </div>
+                <div class="w-full md:w-1/2 lg:w-[280px]">
+                    <h4 class="text-[22px] font-bold mb-[30px]">Company</h4>
 
-                <!-- Contact -->
-                <div>
-
-                    <h4 class="mb-6 text-xl font-semibold">
-                        Contact Us
-                    </h4>
-
-                    <div class="space-y-5 text-gray-400">
-
-                        <div>
-                            <p class="font-medium text-white">
-                                Address
-                            </p>
-
-                            <p>
-                                123 Food Street,<br>
-                                New York, USA
-                            </p>
-                        </div>
-
-                        <div>
-                            <p class="font-medium text-white">
-                                Phone
-                            </p>
-
-                            <p>
-                                +1 (234) 567-890
-                            </p>
-                        </div>
-
-                        <div>
-                            <p class="font-medium text-white">
-                                Email
-                            </p>
-
-                            <p>
-                                hello@foodie.com
-                            </p>
-                        </div>
-
-                        <div>
-                            <p class="font-medium text-white">
-                                Opening Hours
-                            </p>
-
-                            <p>
-                                Everyday • 9:00 AM – 11:00 PM
-                            </p>
-                        </div>
-
-                    </div>
-
+                    <ul>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300" href="#">About
+                                Us</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Careers</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Customers</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Community</a>
+                        </li>
+                    </ul>
                 </div>
+                <div class="w-full md:w-1/2 lg:w-[160px]">
+                    <h4 class="text-[22px] font-bold mb-[30px]">Company</h4>
 
+                    <ul>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300" href="#">About
+                                Us</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Careers</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Customers</a>
+                        </li>
+                        <li>
+                            <a class="inline-block py-1 text-white/50 hover:text-white duration-300"
+                                href="#">Community</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-
         </div>
-
-        <div class="border-t border-gray-800">
-
-            <div
-                class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-sm text-gray-400 md:flex-row">
-
-                <p>
-                    © 2026 Foodie Restaurant. All Rights Reserved.
-                </p>
-
-                <div class="flex gap-6">
-
-                    <a href="#" class="hover:text-orange-400">
-                        Privacy Policy
-                    </a>
-
-                    <a href="#" class="hover:text-orange-400">
-                        Terms & Conditions
-                    </a>
-
-                </div>
-
-            </div>
-
+        <div class="py-[40px] border-t border-white/5">
+            <p class="text-white/70 text-sm text-center">Copyrights © 2021. All rights reserved by ThemeTags</p>
         </div>
-
     </footer>
+    <!-- Footer end -->
 </body>
 
 </html>
