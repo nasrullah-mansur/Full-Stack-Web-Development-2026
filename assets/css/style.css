@@ -343,6 +343,18 @@
   .w-full {
     width: 100%;
   }
+  .max-w-\[200px\] {
+    max-width: 200px;
+  }
+  .max-w-\[240px\] {
+    max-width: 240px;
+  }
+  .max-w-\[270px\] {
+    max-width: 270px;
+  }
+  .max-w-\[300px\] {
+    max-width: 300px;
+  }
   .max-w-\[690px\] {
     max-width: 690px;
   }
@@ -370,10 +382,6 @@
     --tw-translate-y: 3px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
-  .translate-y-\[30px\] {
-    --tw-translate-y: 30px;
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
   .translate-y-\[60px\] {
     --tw-translate-y: 60px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -395,6 +403,9 @@
   }
   .flex-col {
     flex-direction: column;
+  }
+  .flex-row {
+    flex-direction: row;
   }
   .flex-wrap {
     flex-wrap: wrap;
@@ -431,9 +442,6 @@
   }
   .gap-x-\[10px\] {
     column-gap: 10px;
-  }
-  .gap-x-\[20px\] {
-    column-gap: 20px;
   }
   .gap-x-\[30px\] {
     column-gap: 30px;
@@ -621,6 +629,12 @@
   }
   .py-\[40px\] {
     padding-block: 40px;
+  }
+  .py-\[50px\] {
+    padding-block: 50px;
+  }
+  .py-\[80px\] {
+    padding-block: 80px;
   }
   .py-\[100px\] {
     padding-block: 100px;
@@ -858,13 +872,31 @@
     .md\:w-1\/2 {
       width: calc(1 / 2 * 100%);
     }
+    .md\:w-2\/3 {
+      width: calc(2 / 3 * 100%);
+    }
+    .md\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .md\:flex-row {
+      flex-direction: row;
+    }
+    .md\:py-\[100px\] {
+      padding-block: 100px;
+    }
   }
   @media (width >= 64rem) {
+    .lg\:-mt-\[100px\] {
+      margin-top: calc(100px * -1);
+    }
     .lg\:block {
       display: block;
     }
     .lg\:hidden {
       display: none;
+    }
+    .lg\:w-1\/2 {
+      width: calc(1 / 2 * 100%);
     }
     .lg\:w-\[160px\] {
       width: 160px;
@@ -875,11 +907,35 @@
     .lg\:w-\[380px\] {
       width: 380px;
     }
+    .lg\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .lg\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .lg\:flex-row {
+      flex-direction: row;
+    }
     .lg\:flex-nowrap {
       flex-wrap: nowrap;
     }
+    .lg\:justify-between {
+      justify-content: space-between;
+    }
+    .lg\:justify-start {
+      justify-content: flex-start;
+    }
+    .lg\:py-\[190px\] {
+      padding-block: 190px;
+    }
     .lg\:pr-0 {
       padding-right: 0px;
+    }
+    .lg\:pl-\[100px\] {
+      padding-left: 100px;
+    }
+    .lg\:text-left {
+      text-align: left;
     }
   }
 }
