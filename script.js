@@ -1,70 +1,89 @@
 
-// birth year
-// running year
 
-// Hello <name>. You are <age> year old. 
+// let result = 95;
 
 
+// if (result > 90) {
+//     console.log("A+");
+// }
 
-function ageViewer(name, age) {
+// else if (result > 80) {
+//     console.log("A");
+// }
 
-    let birthYear = age;
-    let currentYear = 2026;
+// else if (result > 70) {
+//     console.log("A-");
+// }
 
-    let ageCount = currentYear - birthYear;
 
-    return "Hello " + name + ". You are " + ageCount + " years old."
+// else {
+//     console.log("konota mile nai");
+// }
+
+
+
+let a = 100;
+let b = "hasan"
+
+if (a === 100 && b == "hasan") {
+    console.log("thik ase");
 }
 
-let a = {
-    firstName: "Hello",
-    lastName: "Dunia",
-    fullName: function () {
-        return this.firstName + " " + this.lastName;
-    }
-}
+// Truthy values
+// 123459
+// "hello"
+// true
+// {}
+// []
+// () => {}
 
-// console.log(a.fullName());
-
-
-
-one.innerText = ageViewer("Student One", 2015);
-two.innerText = ageViewer("Student Two", 2005);
-
-
+// Falsy value
+// false
+// null
+// undefined
+// 0
+// ""
 
 
 
-let myFn = () => console.log("hello arrow function");
-
-let myFn2 = () => "Ami valo asi"
-
-let myFn3 = name => (
-    "hello " + name
-)
 
 
+// let price = 1;
 
-console.log(myFn3("Student"));
+// let username = "abcd";
 
-
-
-let calculate = (n1, ...rest) => {
-    return rest;
-}
-
-
-console.log(calculate(10, 20, 30, 40, 50, 60, 70));
+// if (username == "") {
+//     console.log("price ase");
+// }
+// else {
+//     console.log("price nai");
+// }
 
 
 
-let finalTest = (num) => {
-    return "this is " + num;
-}
+// let z = 20;
+
+// // if (z < 10) {
+// //     z = 20;
+// // }
+
+// // else {
+// //     z = 30;
+// // }
+
+// z = z == 20 ? "thik ase" : "thik nai"
 
 
-console.log(finalTest.bind(20));
+// console.log(z);
 
+
+let output = 10;
+
+output = 10 ** 3;
+
+
+
+console.log(output);
 
 
 
