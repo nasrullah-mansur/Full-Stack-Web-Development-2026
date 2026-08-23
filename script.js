@@ -1,89 +1,119 @@
 
+let day = 9;
+let output = "";
 
-// let result = 95;
-
-
-// if (result > 90) {
-//     console.log("A+");
+// if (day === 1) {
+//     output = "Saturday"
 // }
 
-// else if (result > 80) {
-//     console.log("A");
+// else if (day === 2) {
+//     output = "Sunday"
 // }
 
-// else if (result > 70) {
-//     console.log("A-");
+// else if (day === 3) {
+//     output = "Monday";
 // }
 
+// else if (day === 4) {
+//     output = "Tuesday"
+// }
+
+// else if (day === 5) {
+//     output = "Wednesday";
+// }
+
+// else if (day === 6) {
+//     output = "Thursday";
+// }
+
+// else if (day === 7) {
+//     output = "Friday";
+// }
 
 // else {
-//     console.log("konota mile nai");
+//     output = "Invalid Day"
 // }
 
 
+switch (day) {
+    case 1:
+        output = "Saturday";
+        break;
 
-let a = 100;
-let b = "hasan"
+    case 2:
+        output = "Sunday";
+        break;
 
-if (a === 100 && b == "hasan") {
-    console.log("thik ase");
+    case 3:
+        output = "Monday";
+        break;
+
+    case 4:
+        output = "Tuesday";
+        break;
+
+    case 5:
+        output = "Wednesday";
+        break;
+
+    case 6:
+        output = "Thursday";
+        break;
+
+    case 7:
+        output = "Friday";
+        break;
+
+    default:
+        output = "Invalid Day"
 }
 
-// Truthy values
-// 123459
-// "hello"
-// true
-// {}
-// []
-// () => {}
 
-// Falsy value
-// false
-// null
-// undefined
-// 0
-// ""
-
-
-
-
-
-// let price = 1;
-
-// let username = "abcd";
-
-// if (username == "") {
-//     console.log("price ase");
-// }
-// else {
-//     console.log("price nai");
+// for (let i = 1; i <= 10; i = i + 1) {
+//     console.log(i);
 // }
 
+for (let i = 1; i <= 20; i++) {
+
+    if (i === 2) {
+        continue;
+    }
+
+    if (i === 5) {
+        continue;
+    }
+
+    // console.log(i);
+
+    // if (i === 10) {
+    //     break;
+    // }
+}
 
 
-// let z = 20;
+// let arr = [10, 20, 30, 40, 50];
 
-// // if (z < 10) {
-// //     z = 20;
-// // }
+// for (let num in arr) {
+//     console.log(num);
 
-// // else {
-// //     z = 30;
-// // }
+// }
 
-// z = z == 20 ? "thik ase" : "thik nai"
+let obj = {
+    name: "my name",
+    age: 10,
+    phone: "01234",
+    address: "Dhaka",
+    "birth day": "12 june 2026"
+}
 
+for (const key in obj) {
 
-// console.log(z);
+    let output = `My ${key} is ${obj[key]}`
 
+    console.log(output);
 
-let output = 10;
+}
 
-output = 10 ** 3;
-
-
-
-console.log(output);
 
 
 
