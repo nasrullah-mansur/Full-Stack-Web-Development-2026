@@ -1,38 +1,33 @@
-"use strict";
 
 
 
-// let fn = function () {
-//     console.log("this is a function");
-// }
 
-// fn();
+// console.dir(window);
 
 
-// a = 10;
+// confirm("Are you sure you want to give me ghusi?")
 
-// console.log(a);
-
-let c = 10;
+// alert("hello alert");
 
 
-let a = [];
+let one = document.getElementById("one");
+let oneAnother = document.getElementsByTagName("li");
+let testClass = document.getElementsByClassName("test");
 
-let b = [];
-
-
-// let a = {
-//     reference: "abcdd", 
-//     value: { name: "name", age: 10 }
-// }
-
-// let b = {
-//     reference: "efefawf", 
-//     value: { name: "name", age: 10 }
-// }
+let two = document.querySelector(".two")
+let twoAnother = document.querySelectorAll(".two")
 
 
-let output = a === b;
 
-console.log(output);
+console.dir(one);
+console.dir(oneAnother);
+console.dir(testClass);
+console.dir(two);
+console.dir(twoAnother);
+
+
+
+
+
+
 
