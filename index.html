@@ -9,27 +9,38 @@
   <link href="/src/style.css" rel="stylesheet">
 </head>
 
-<body class="w-full h-screen bg-gray-200 flex justify-center items-center">
+<body class="w-full min-h-screen bg-gray-200 flex justify-center my-[100px]">
 
 
 
   <div class="w-[480px] bg-white p-4 rounded-md">
     <h2 class="text-[26px] font-semibold text-center">To do app</h2>
 
-    <form id="main_form" action="" class="py-4 flex">
-      <input id="create_input" name="test" class="w-full border border-gray-400 p-2 rounded-md" type="text"
-        placeholder="Type your task ...">
-      <button class="p-2 bg-green-600 ml-2 rounded-md cursor-pointer text-white" type="submit">Add</button>
+    <form id="main_form" action="">
+      <div class="pt-4 flex">
+        <input id="create_input" name="test" class="w-full border border-gray-400 p-2 rounded-md" type="text"
+          placeholder="Type your task ...">
+        <button class="p-2 bg-green-600 ml-2 rounded-md cursor-pointer text-white" type="submit">Add</button>
+
+      </div>
+
+      <!-- <input class="border" type="text">
+      <input class="border" type="text">
+      <input class="border" type="text">
+      <input class="border" type="text">
+      <input class="border" type="text"> -->
     </form>
 
-    <div id="task-list-parent">
+    <span id="error_msg" class="text-xs text-red-500 hidden">Please write something in input box.</span>
+
+    <div id="task-list-parent" class="mt-4">
 
     </div>
 
     <div class="flex items-center justify-between mt-6">
-      <p>You have 4 task</p>
+      <p>You have <span id="total_task_count">0</span> task</p>
 
-      <button
+      <button id="clear_task"
         class="text-danger bg-neutral-primary border border-danger hover:bg-danger hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Clear
         all</button>
     </div>
