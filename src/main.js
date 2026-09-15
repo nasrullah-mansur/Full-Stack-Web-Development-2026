@@ -3,6 +3,7 @@ let createInput = document.getElementById("create_input")
 let errorMsg = document.getElementById("error_msg")
 let total_task_count = document.getElementById("total_task_count")
 let clear_task = document.getElementById("clear_task")
+let taskListParent = document.getElementById('task-list-parent');
 let taskList = [];
 
 // This is event handler to add task;
@@ -33,19 +34,23 @@ function addToto(event) {
 
 // Render tasks to html element;
 function renderHtmlElement() {
-  let taskListParent = document.getElementById('task-list-parent');
-  let updateElements = taskList.map((item) => {
+
+  let updateElements = taskList.map((item, index) => {
     return `
     
     <div class="flex bg-green-100 rounded-md items-center p-1 mb-2">
-        <p class="w-full">${item.title}</p>
+        <p class="${item.isDone == true ? "w-full line-through opacity-80" : "w-full"}">${index + 1} ${item.title}</p>
         <div class="flex gap-1">
-          <button type="button"
-            class="text-fg-brand bg-neutral-primary border border-brand hover:bg-brand hover:text-white focus:ring-4 focus:ring-brand-subtle font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Done</button>
+          <button 
+            type="button"
+            id="done-${item.id}"
+            class="text-fg-brand done-btn bg-neutral-primary border border-brand hover:bg-brand hover:text-white focus:ring-4 focus:ring-brand-subtle font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Done</button>
           <button type="button"
             class="text-success bg-neutral-primary border border-success hover:bg-success hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Edit</button>
-          <button type="button"
-            class="text-danger bg-neutral-primary border border-danger hover:bg-danger hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Del</button>
+          <button 
+          id="${item.id}"
+            type="button"
+            class="text-danger delete-btn bg-neutral-primary border border-danger hover:bg-danger hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Del</button>
         </div>
       </div>
     
@@ -66,6 +71,64 @@ renderHtmlElement();
 
 
 // Delete task;
+
+let deleteBtns = document.querySelectorAll('.delete-btn')
+
+taskListParent.addEventListener('click', (event) => {
+  let checkDeleteBtn = event.target.classList.contains("delete-btn");
+
+  if (checkDeleteBtn == false) {
+    return;
+  }
+
+  let isConfirm = confirm("Are you sure you want to remove it?")
+
+  if (isConfirm == false) {
+    return;
+  }
+
+  // delete code;
+  let idFromBtnTag = event.target.getAttribute("id");
+
+  let updateTasksAfterDelete = taskList.filter((task) => {
+    return task.id != idFromBtnTag;
+  })
+
+  taskList = updateTasksAfterDelete;
+
+  renderHtmlElement()
+  calculateTotalTask();
+
+})
+
+// Change status;
+taskListParent.addEventListener('click', (event) => {
+  let checkDoneBtn = event.target.classList.contains("done-btn");
+
+  if (!checkDoneBtn) {
+    return;
+  }
+
+  let idFromDoneBtn = event.target.getAttribute("id");
+  const updateListAfterChangingStatus = taskList.map((item) => {
+    if (("done-" + item.id) === idFromDoneBtn) {
+      return {
+        ...item,
+        isDone: !item.isDone
+      }
+    }
+
+    else {
+      return item;
+    }
+  })
+
+  taskList = updateListAfterChangingStatus;
+
+  renderHtmlElement()
+
+
+})
 
 
 // Clear task;
@@ -98,3 +161,6 @@ function clearAllTasks() {
 }
 
 clearAllTasks()
+
+
+
