@@ -4,13 +4,21 @@ let errorMsg = document.getElementById("error_msg")
 let total_task_count = document.getElementById("total_task_count")
 let clear_task = document.getElementById("clear_task")
 let taskListParent = document.getElementById('task-list-parent');
+let submit_form_btn = document.getElementById("submit_form_btn")
 let taskList = [];
+let editItemId = null;
+import Toastify from 'toastify-js';
+import "toastify-js/src/toastify.css";
+
+import AOS from "aos";
+
+AOS.init();
 
 // This is event handler to add task;
-mainForm.addEventListener("submit", addToto)
+mainForm.addEventListener("submit", addOrUpdateToDo)
 
 // Function for adding task to list by event listener;
-function addToto(event) {
+function addOrUpdateToDo(event) {
   event.preventDefault();
   let inputValue = createInput.value;
 
@@ -19,11 +27,53 @@ function addToto(event) {
     return;
   }
 
-  taskList.push({
-    id: crypto.randomUUID(),
-    title: inputValue,
-    isDone: false,
-  })
+  if (editItemId) {
+    // Update item;
+
+    const updateListAfterEdit = taskList.map((item) => {
+      if (("edit-" + item.id) == editItemId) {
+        return {
+          ...item,
+          title: inputValue
+        }
+      }
+
+      else {
+        return item;
+      }
+    })
+
+    taskList = updateListAfterEdit;
+    submit_form_btn.innerText = "Add"
+    editItemId = null;
+
+    Toastify({
+      text: "Task updated successfully",
+      className: "success",
+      style: {
+        background: "linear-gradient(to right, #00b09b, #96c93d)",
+      }
+    }).showToast();
+
+
+  } else {
+    // Add item;
+    taskList.push({
+      id: crypto.randomUUID(),
+      title: inputValue,
+      isDone: false,
+    })
+
+    Toastify({
+      text: "Task added successfully",
+      className: "success",
+      style: {
+        background: "linear-gradient(to right, #00b09b, #96c93d)",
+      }
+    }).showToast();
+  }
+
+
   renderHtmlElement();
 
   // createInput.value = ""
@@ -46,7 +96,8 @@ function renderHtmlElement() {
             id="done-${item.id}"
             class="text-fg-brand done-btn bg-neutral-primary border border-brand hover:bg-brand hover:text-white focus:ring-4 focus:ring-brand-subtle font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Done</button>
           <button type="button"
-            class="text-success bg-neutral-primary border border-success hover:bg-success hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Edit</button>
+          id="edit-${item.id}"
+            class="text-success edit-btn bg-neutral-primary border border-success hover:bg-success hover:text-white focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none">Edit</button>
           <button 
           id="${item.id}"
             type="button"
@@ -65,14 +116,32 @@ renderHtmlElement();
 
 
 // Edit task;
+taskListParent.addEventListener("click", (event) => {
+  let checkEditBtn = event.target.classList.contains("edit-btn");
 
+  if (checkEditBtn == false) {
+    return;
+  }
 
-// Update task;
+  let idFromBtnTag = event.target.getAttribute("id");
+
+  editItemId = idFromBtnTag;
+
+  let editItem = taskList.find((item) => {
+    return ("edit-" + item.id) == editItemId;
+  });
+
+  if (!editItem) return;
+
+  createInput.value = editItem.title;
+  submit_form_btn.innerText = "Update"
+
+  console.log(editItemId);
+
+})
 
 
 // Delete task;
-
-let deleteBtns = document.querySelectorAll('.delete-btn')
 
 taskListParent.addEventListener('click', (event) => {
   let checkDeleteBtn = event.target.classList.contains("delete-btn");
@@ -98,6 +167,14 @@ taskListParent.addEventListener('click', (event) => {
 
   renderHtmlElement()
   calculateTotalTask();
+
+  Toastify({
+    text: "Task removed successfully",
+    className: "success",
+    style: {
+      background: "linear-gradient(to right, #00b09b, #96c93d)",
+    }
+  }).showToast();
 
 })
 

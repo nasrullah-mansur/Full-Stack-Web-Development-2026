@@ -6,6 +6,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class-42</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link href="/src/style.css" rel="stylesheet">
 </head>
 
@@ -13,14 +14,15 @@
 
 
 
-  <div class="w-[480px] bg-white p-4 rounded-md">
+  <div class="w-[480px] bg-white p-4 rounded-md" data-aos="fade-up" data-aos-anchor-placement="top-center">
     <h2 class="text-[26px] font-semibold text-center">To do app</h2>
 
     <form id="main_form" action="">
       <div class="pt-4 flex">
         <input id="create_input" name="test" class="w-full border border-gray-400 p-2 rounded-md" type="text"
           placeholder="Type your task ...">
-        <button class="p-2 bg-green-600 ml-2 rounded-md cursor-pointer text-white" type="submit">Add</button>
+        <button id="submit_form_btn" class="p-2 bg-green-600 ml-2 rounded-md cursor-pointer text-white"
+          type="submit">Add</button>
 
       </div>
 
