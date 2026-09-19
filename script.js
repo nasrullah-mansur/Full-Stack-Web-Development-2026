@@ -1,132 +1,134 @@
 
-// let myObj = {
-//     name: "my name",
-// }
+// let parent = document.querySelector(".parent");
 
-// let myObj2 = new Object({
-//     name: "my name",
-//     age: 10,
-// });
-
-// // myObj.age = 10;
-
-// // myObj2.age = 30;
-
-// // delete myObj2.name;
+// let child = document.querySelector(".child");
 
 
-// let key = "name";
-
-// let output = myObj["name"];
-
-
-
-// console.log(myObj, myObj2, output);
+// parent.addEventListener("click", () => {
+//     console.log("hello I am parent");
+// })
 
 
-
-let student = {
-    id: 1,
-    name: "abdullah",
-    age: 15,
-    className: "class one",
-    address: "Dhaka",
-    another: "another",
-    key: "hello"
-}
-
-let student2 = {
-    id: 1,
-    name: "abdullah",
-    age: 15,
-    className: "class one",
-    address: "Dhaka",
-    another: "another",
-    key: "hello",
-    price: undefined,
-    info: function () {
-        return `my name is ${this.name} and my age is ${this.age}`;
-    }
-}
+// child.addEventListener("click", (e) => {
+//     e.stopPropagation();
+//     console.log("hello I am child");
+// })
 
 
-// console.log(student2.info());
+// let lis = document.querySelectorAll('li');
+
+// lis.forEach((li) => {
+//     li.addEventListener('click', (e) => {
+//         console.log(e.target.innerText);
+//     })
+// })
+
+
+// let ul = document.querySelector('ul');
+
+// ul.addEventListener('click', (e) => {
+//     if (e.target.localName == "li") {
+//         console.log(e.target.innerText);
+
+//     }
+// })
+
+
+// let testUl = document.getElementById('test');
+// let liList = [];
+
+
+// Array.from({ length: 1500 }).forEach((item, index) => {
+//     // testUl.innerHTML += `<li>${index + 1}</li>`
+
+//     liList.push(`<li>${index + 1}</li>`)
+// })
+
+// testUl.innerHTML = liList.join('');
+
+
+// let a = document.querySelector('a');
+
+// a.addEventListener('click', (e) => {
+//     e.preventDefault();
+
+//     // let myId = document.querySelector("[data-id]")
+//     // let myId = e.target.getAttribute('data-id');
+//     let myId = e.target.dataset.userId;
+
+//     console.log(myId);
+
+
+// })
+
+
+// let myChild = document.querySelector('.child');
+
+// let rect = myChild.getBoundingClientRect();
+
+// console.dir(rect);
 
 
 
-// let { id, name } = student2;
+let btn = document.querySelector('button');
+let h2 = document.querySelector('h2');
 
-// let objectId = student.id;
-// let objectName = student.name;
+btn.addEventListener('click', () => {
 
-// console.log(objectId, objectName);
-
-// let { id: objectId, name: objectName, price = 0, ...rest } = student2;
-
-// console.log(objectId, objectName, price, rest);
-
-
-
-
-
-
-// let keys = Object.keys(student);
-
-// console.log(keys);
-
-
-// for (let key in student) {
-
-//     // "key is id and value is 1";
-
-//     console.log(`key is ${key} and value is ${student[key]}`);
-
-
-// }
-
-
-// let one = {
-//     id: 1,
-//     name: "abdullah"
-// }
-
-// let two = {
-//     age: 15,
-//     address: "Dhaka"
-// }
-
-// let final = {
-//     ...one,
-//     ...two,
-//     test: "test"
-// }
-
-
-// console.log(final);
-
-// {
-//     name: "abdullah",
-//     age: 15
-// }
-
-
-function testFn({ name, age }) {
-
-    console.log(`my name is ${name} and my age is ${age}`);
-
-}
-
-
-let obj = {
-    name: "abc",
-    age: 10
-}
-
-let { name, age } = obj
-
-
-testFn({
-    name: "abdullah",
-    age: 15
+    h2.scrollIntoView({
+        behavior: "smooth"
+    })
 })
+
+
+let scrollToTop = document.getElementById('scrollToTop')
+
+window.addEventListener('scroll', () => {
+
+    let scrollY = window.scrollY;
+
+
+    if (scrollY > 100) {
+        scrollToTop.classList.add('show')
+        scrollToTop.classList.remove('hide')
+    }
+
+    else {
+        scrollToTop.classList.add('hide')
+        scrollToTop.classList.remove('show')
+    }
+
+
+
+})
+
+scrollToTop.addEventListener('click', () => {
+
+
+    window.scrollTo({
+        behavior: "smooth",
+        top: 0
+    })
+
+
+
+})
+
+
+setTimeout(() => {
+
+    console.log("Ghum theke jago");
+
+
+}, 2000);
+
+setInterval(() => {
+
+    console.log("Sorry");
+
+
+
+}, 2000)
+
+
 
