@@ -1,134 +1,123 @@
 
-// let parent = document.querySelector(".parent");
 
-// let child = document.querySelector(".child");
+// let student1 = {
+//     name: "student one",
+//     age: 10
+// };
 
+// let student2 = {
+//     name: "student two",
+//     age: 15
+// };
 
-// parent.addEventListener("click", () => {
-//     console.log("hello I am parent");
-// })
-
-
-// child.addEventListener("click", (e) => {
-//     e.stopPropagation();
-//     console.log("hello I am child");
-// })
-
-
-// let lis = document.querySelectorAll('li');
-
-// lis.forEach((li) => {
-//     li.addEventListener('click', (e) => {
-//         console.log(e.target.innerText);
-//     })
-// })
+// let student3 = {
+//     name: "student three",
+//     age: 20
+// };
 
 
-// let ul = document.querySelector('ul');
+// function Student(name, age) {
+//     this.name = name;
+//     this.age = age;
+// }
 
-// ul.addEventListener('click', (e) => {
-//     if (e.target.localName == "li") {
-//         console.log(e.target.innerText);
+// // Student.prototype.info = function () {
+// //     console.log("this is proto");
+// // }
 
+
+// Object.prototype.info = function () {
+//     console.log("this is proto");
+// }
+
+
+// let student1 = new Student("student one", 10)
+
+
+// console.log(student1);
+// console.log(student1.name);
+// console.log(student1.age);
+// console.log(student1.info());
+
+
+
+
+// function one(n1, n2) {
+//     console.log(n1 + n2);
+// }
+
+
+// one(10, 20);
+
+
+
+// function createCounter() {
+//     let count = 0; // Outer scope variable
+
+//     return function () {
+//         // Inner function forms a closure over 'count'
+//         count++;
+//         return count;
+//     };
+// }
+
+
+// const counter = createCounter();
+
+// console.log(counter());
+// console.log(counter());
+// console.log(counter());
+
+
+
+// function countDown(number) {
+//     // 1. Base Case
+//     if (number <= 0) {
+//         console.log("All done!");
+//         return; // Stops the execution
 //     }
-// })
 
+//     // Action
+//     console.log(number);
 
-// let testUl = document.getElementById('test');
-// let liList = [];
-
-
-// Array.from({ length: 1500 }).forEach((item, index) => {
-//     // testUl.innerHTML += `<li>${index + 1}</li>`
-
-//     liList.push(`<li>${index + 1}</li>`)
-// })
-
-// testUl.innerHTML = liList.join('');
-
-
-// let a = document.querySelector('a');
-
-// a.addEventListener('click', (e) => {
-//     e.preventDefault();
-
-//     // let myId = document.querySelector("[data-id]")
-//     // let myId = e.target.getAttribute('data-id');
-//     let myId = e.target.dataset.userId;
-
-//     console.log(myId);
-
-
-// })
-
-
-// let myChild = document.querySelector('.child');
-
-// let rect = myChild.getBoundingClientRect();
-
-// console.dir(rect);
+//     // 2. Recursive Case (subtracts 1 to move closer to 0)
+//     countDown(number - 1);
+// }
 
 
 
-let btn = document.querySelector('button');
-let h2 = document.querySelector('h2');
 
-btn.addEventListener('click', () => {
+// // countDown(10)
 
-    h2.scrollIntoView({
-        behavior: "smooth"
-    })
-})
+// let myStr = " I love JavaScript ";
 
-
-let scrollToTop = document.getElementById('scrollToTop')
-
-window.addEventListener('scroll', () => {
-
-    let scrollY = window.scrollY;
+// let output = myStr.includes("JavaScript");
+// // output = myStr.indexOf("JavaScript");
+// // output = myStr.startsWith("I");
+// // output = myStr.endsWith(".pdf");
+// // output = myStr.replace("JavaScript", "Sleeping");
+// // output = myStr.repeat(5);
+// // output = myStr.trim();
+// output = myStr.padStart(20, "Hello");
 
 
-    if (scrollY > 100) {
-        scrollToTop.classList.add('show')
-        scrollToTop.classList.remove('hide')
-    }
-
-    else {
-        scrollToTop.classList.add('hide')
-        scrollToTop.classList.remove('show')
-    }
+// console.log(output);
 
 
 
-})
-
-scrollToTop.addEventListener('click', () => {
+// let myNum = 100.4958746394759;
 
 
-    window.scrollTo({
-        behavior: "smooth",
-        top: 0
-    })
+// let output = Number.isInteger(myNum);
+// output = Number.parseFloat(myNum);
+// output = myNum.toFixed(2);
 
+// console.log(output);
 
+let date = new Date();
 
-})
-
-
-setTimeout(() => {
-
-    console.log("Ghum theke jago");
-
-
-}, 2000);
-
-setInterval(() => {
-
-    console.log("Sorry");
-
-
-
-}, 2000)
-
-
+console.log(date.getDate());
+console.log(date.getMonth());
+console.log(date.getDay());
+console.log(date.getHours());
 
