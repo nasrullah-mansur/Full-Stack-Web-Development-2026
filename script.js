@@ -1,123 +1,103 @@
 
-
-// let student1 = {
-//     name: "student one",
-//     age: 10
-// };
-
-// let student2 = {
-//     name: "student two",
-//     age: 15
-// };
-
-// let student3 = {
-//     name: "student three",
-//     age: 20
-// };
+// let totalPrice = null;
 
 
-// function Student(name, age) {
-//     this.name = name;
-//     this.age = age;
+// let one = (callback) => {
+//     console.log("Keep the order");
+
+//     callback();
 // }
 
-// // Student.prototype.info = function () {
-// //     console.log("this is proto");
-// // }
+// let two = (callback) => {
+//     setTimeout(() => {
+//         console.log("Calculate price");
+//         totalPrice = 200;
 
+//         callback();
+//     }, 2000);
+// }
 
-// Object.prototype.info = function () {
-//     console.log("this is proto");
+// let three = () => {
+//     // console.log("this is function number three");
+//     console.log(`You have to pay ${totalPrice} Taka`);
+
 // }
 
 
-// let student1 = new Student("student one", 10)
-
-
-// console.log(student1);
-// console.log(student1.name);
-// console.log(student1.age);
-// console.log(student1.info());
-
+// one(() => {
+//     two(() => {
+//         three();
+//     });
+// });
 
 
 
-// function one(n1, n2) {
-//     console.log(n1 + n2);
-// }
+// let myPromise = new Promise((resolve, reject) => {
+//     let payment = false;
 
-
-// one(10, 20);
-
-
-
-// function createCounter() {
-//     let count = 0; // Outer scope variable
-
-//     return function () {
-//         // Inner function forms a closure over 'count'
-//         count++;
-//         return count;
-//     };
-// }
-
-
-// const counter = createCounter();
-
-// console.log(counter());
-// console.log(counter());
-// console.log(counter());
-
-
-
-// function countDown(number) {
-//     // 1. Base Case
-//     if (number <= 0) {
-//         console.log("All done!");
-//         return; // Stops the execution
+//     if (payment) {
+//         resolve("You can pay now");
+//     } else {
+//         reject("You can't pay now");
 //     }
 
-//     // Action
-//     console.log(number);
-
-//     // 2. Recursive Case (subtracts 1 to move closer to 0)
-//     countDown(number - 1);
-// }
+// });
 
 
+// myPromise.then((data) => {
+//     console.log("Promise done", data);
+
+// }).catch((error) => {
+//     console.log("this is rejected promise", error);
+
+// }).finally(() => {
+//     console.log("hello this is final");
+
+// });
 
 
-// // countDown(10)
+// let url = "https://jsonplaceholder.typicode.com/users"
+// let url = "https://admin.insafgallery.com/api/products/midnight-glow-sequined-outfit"
 
-// let myStr = " I love JavaScript ";
+// let data = fetch(url);
 
-// let output = myStr.includes("JavaScript");
-// // output = myStr.indexOf("JavaScript");
-// // output = myStr.startsWith("I");
-// // output = myStr.endsWith(".pdf");
-// // output = myStr.replace("JavaScript", "Sleeping");
-// // output = myStr.repeat(5);
-// // output = myStr.trim();
-// output = myStr.padStart(20, "Hello");
+// data.then((response) => {
+//     console.log("this is our response", response);
 
+//     return response.json();
+// }).then((data) => {
+//     console.log("this is data", data);
 
-// console.log(output);
+// })
 
-
-
-// let myNum = 100.4958746394759;
+// console.log(data);
 
 
-// let output = Number.isInteger(myNum);
-// output = Number.parseFloat(myNum);
-// output = myNum.toFixed(2);
+async function getData() {
 
-// console.log(output);
+    try {
+        let url = "https://ajsonplaceholder.typicode.com/users"
+        let response = await fetch(url);
+        let data = await response.json();
+        console.log(data);
+    }
 
-let date = new Date();
+    catch (error) {
 
-console.log(date.getDate());
-console.log(date.getMonth());
-console.log(date.getDay());
-console.log(date.getHours());
+        // throw new Error("vai ki korala tumi?");
+
+        console.error(error.message);
+
+    }
+
+    finally {
+        console.log("Nice try");
+
+    }
+
+
+}
+
+
+getData();
 
